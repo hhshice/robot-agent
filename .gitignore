@@ -1,0 +1,18 @@
+.idea/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Local runtime outputs
+logs/
+*.log
+
+# Vector database/index artifacts
+chroma_db/
+agent/chroma_db/
+rag/chroma_db/
+rag/faiss_index/
+
+# Optional local env
+.env
